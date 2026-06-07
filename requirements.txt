@@ -1,0 +1,8 @@
+flask
+nltk
+spacy
+numpy
+scikit-learn
+fuzzywuzzy
+python-Levenshtein
+
